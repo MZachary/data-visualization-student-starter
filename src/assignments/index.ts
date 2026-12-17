@@ -54,4 +54,4 @@ export const assignments: Assignment[] = [
 
 export const assignmentsMap = new Map(assignments.map((ex) => [ex.id, ex]));
 
-export const defaultAssignment = '1';
+export const defaultAssignment = '13';

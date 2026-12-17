@@ -49,11 +49,11 @@ export function ElectricityExplorer() {
     <section className="week-thirteen">
       <div className="w13-inner">
         <header className="w13-header">
-          <p className="w13-eyebrow">WEEK 13 / ELECTRICITY EXPLORER</p>
+          <p className="w13-eyebrow">INTERACTIVE ELECTRICITY EXPLORER</p>
           <h1>Where electricity begins</h1>
           <p>
-            Move from regional generation patterns to the plants behind them, with clearer linked
-            focus across every view.
+            Compare how regions generate electricity, then explore the power plants behind those
+            patterns.
           </p>
         </header>
         {error ? (

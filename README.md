@@ -3,7 +3,7 @@
 An interactive exploration of how electricity generation changes by fuel, time, and region—and of
 the power plants behind those patterns.
 
-**[Explore the live project](https://mzachary.github.io/data-visualization-student-starter/?example=13&hideSidebar=true)**
+**[Explore the live project](https://mzachary.github.io/data-visualization-student-starter/)**
 · Built for [Constructing Visualizations](https://github.com/curran/constructing-visualizations)
 
 ![The final electricity explorer maps the power plants behind regional generation patterns](docs/readme/week-13-plant-map.png)
@@ -31,6 +31,8 @@ The first electricity prototype in Week 3 was intentionally simple. It loaded ho
 data from the U.S. Energy Information Administration (EIA), let the viewer choose a reporting area
 and UTC hour, and encoded each fuel source as a horizontal bar.
 
+**[Open the Week 3 prototype](https://mzachary.github.io/data-visualization-student-starter/?example=3&hideSidebar=true)**
+
 ![Week 3: the first hourly generation chart](docs/readme/week-03-first-chart.png)
 
 This version helped me understand the data before trying to tell a larger story. It also established
@@ -47,6 +49,8 @@ better than bars, while the bars remained useful for a close comparison at one s
 By Week 6, the biggest missing piece was place. Looking at California and then Texas in separate
 views made comparison harder than it needed to be, so I rebuilt the layout around two coordinated
 panels.
+
+**[Open the Week 6 comparison](https://mzachary.github.io/data-visualization-student-starter/?example=6&hideSidebar=true)**
 
 ![Week 6: California and Texas shown side by side on shared scales](docs/readme/week-06-comparison.png)
 
@@ -66,6 +70,8 @@ The Week 6 data covered only part of September. For Week 8, I expanded the proje
 and September 2026 across all 13 EIA regions. Each region/month combination is stored as a compact
 JSON shard and loaded only when selected, which made the larger dataset practical in the browser.
 
+**[Open the Week 8 daily-variation explorer](https://mzachary.github.io/data-visualization-student-starter/?example=8&hideSidebar=true)**
+
 That additional history made two new interactions possible:
 
 - Compare seasons by choosing different months in the two panels.
@@ -77,6 +83,8 @@ ramp instead of being restricted to one hour. Hovering a fuel previews it across
 clicking pins the selection. The visual context stays in place even when attention narrows to one
 fuel or one time window.
 
+**[Open the Week 10 brushing interaction](https://mzachary.github.io/data-visualization-student-starter/?example=10&hideSidebar=true)**
+
 ## Connecting patterns to places
 
 The map was part of my earliest sketch, but it required a second dataset and a careful definition of
@@ -84,6 +92,8 @@ what “belongs” to a region. In Week 11 I joined the EIA plant inventory to b
 reference data, then connected that map to the fuel selections in the generation charts. Week 13
 refined the result after feedback by making map scope, time-window state, line inspection, and active
 fuel filters more explicit.
+
+**[Open the Week 11 map milestone](https://mzachary.github.io/data-visualization-student-starter/?example=11&hideSidebar=true)**
 
 The final project has two linked views. **Generation patterns** compares the shapes of two regional
 profiles on a shared scale. A viewer can switch months, inspect an actual day or an average day,
@@ -165,8 +175,10 @@ npm install
 npm run dev
 ```
 
-Open the local URL shown by Vite. The sidebar exposes every saved iteration; add
-`?example=13&hideSidebar=true` to open the final project directly.
+Open the local URL shown by Vite to see the final project. Use **View project archive** or press
+Escape to reveal every saved iteration. You can also use `?example=6` (for example) to open a weekly
+iteration with the archive visible; add `&hideSidebar=true` to any explicit iteration URL for a
+full-width view.
 
 To check the production build and calculation tests:
 
